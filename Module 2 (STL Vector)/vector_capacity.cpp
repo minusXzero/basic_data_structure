@@ -3,8 +3,9 @@ using namespace std;
 int main()
 {
     vector<int>v;
-    // cout << v.size() << endl; // thpe - 1
-    // cout << v.max_size() << endl; //type 2
+    cout << v.size() << endl; // thpe - 1
+    cout << v.max_size() << endl; //type - 2
+    cout << v.capacity() << endl; // type - 3
     v.push_back(10);
     v.push_back(20);
     v.push_back(30);
@@ -21,9 +22,6 @@ int main()
     {
         cout << v[i] << " ";
     }
-
-    
-
 
     return 0;
 }

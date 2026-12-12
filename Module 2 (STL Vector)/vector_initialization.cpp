@@ -19,11 +19,19 @@ int main()
     vector<int>x(a, a+5); */
 
     vector<int>x={1,3,4,6,7};
+    vector<int>x1(x);
     for (int i = 0; i < x.size(); i++)
     {
         cout << x[i] << " ";
     }
     cout << endl;
+    for(int i = 0; i < x.size(); i++)
+    {
+        cout << x1[i] << " ";
+    }
+    cout << endl;
     cout << x.size() <<endl;
+
+    
     return 0;
 }
